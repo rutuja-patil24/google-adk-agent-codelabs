@@ -38,4 +38,4 @@ Each folder has its own README with setup steps, and most have a demo video.
 | 8 | [Google codelab: Currency agent](https://codelabs.developers.google.com/codelabs/currency-agent) |
 | 9 | [Google codelab: Intro to A2A, purchasing concierge](https://codelabs.developers.google.com/intro-a2a-purchasing-concierge) |
 
-Completed as part of MS Software Engineering coursework at San José State University.
+
